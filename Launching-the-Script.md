@@ -5,7 +5,9 @@
 4. Press CTRL+V
     * If the 32 Long name folder is not pasted, follow the instructions for the 1 Folder(again)
 5. Press Enter
-6. Is your 3DS a New or an Old Model -Do you have a circle pad/c-stick above the ABXY buttons? If yes its a New Model -Google is your friend too!
+6. Is your 3DS a New or an Old Model 
+    * Do you have a circle pad/c-stick above the ABXY buttons? If yes its a New Model 
+    * Google is your friend too!
 7. Enter New for new model, old for old model
 8. Press Enter
 9. Enter the Year the console was created/manufactured/flashed -If you have no exact clue, don't input anything, it may take longer if you get it wrong 
